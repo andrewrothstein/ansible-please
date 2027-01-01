@@ -23,6 +23,7 @@ dl_ver() {
     dl $ver darwin arm64
     dl $ver freebsd amd64
     dl $ver linux amd64
+    dl $ver linux arm64
 }
 
-dl_ver ${1:-17.14.0}
+dl_ver ${1:-17.37.1}
