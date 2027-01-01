@@ -1,6 +1,6 @@
 ---
 # defaults file for please
-please_ver: 17.4.0
+please_ver: 17.37.1
 please_mirror: https://github.com/thought-machine/please/releases/download
 please_arch_map:
   aarch64: arm64
@@ -612,3 +612,388 @@ please_checksums:
     freebsd_amd64: sha256:2a2aa0342dba80e78e7fbe3da830fd526b29776a1614f8427e69044bef60514b
     # https://github.com/thought-machine/please/releases/download/v17.14.0/please_17.14.0_linux_amd64.tar.gz.sha256
     linux_amd64: sha256:6475f1db50f109104bc3aaaca7ff91c802845f822bacf02e159c9d8776aa520a
+  '17.15.0':
+    # https://github.com/thought-machine/please/releases/download/v17.15.0/please_17.15.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:194357dd563dfa5ae7578b7457c09cd3ae70ea29a9b8aec7d98b5abc800f0756
+    # https://github.com/thought-machine/please/releases/download/v17.15.0/please_17.15.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:c524f1f39ddf3787668be40bcd40a2a230796c571eac4658075a59add6d03924
+    # https://github.com/thought-machine/please/releases/download/v17.15.0/please_17.15.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:d62c1b5a29dd62c4215b05f729a6d037c8ff839aac480d08a18969fc2037568e
+    # https://github.com/thought-machine/please/releases/download/v17.15.0/please_17.15.0_linux_amd64.tar.gz
+    linux_amd64: sha256:10472b3c2cfb89ff60cecc32b70e0f839ad36a1577a77f88dd1b1e66b067bb4c
+    # https://github.com/thought-machine/please/releases/download/v17.15.0/please_17.15.0_linux_arm64.tar.gz
+    linux_arm64: sha256:92b2813a204ec1c86231d62b5fc163fb756bf8ed0d0e7200dd2412da116c171d
+  '17.15.1':
+    # https://github.com/thought-machine/please/releases/download/v17.15.1/please_17.15.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:7b23307376ebc25a2095bcb03bb70444104b961c7853215c607d13f5cce40930
+    # https://github.com/thought-machine/please/releases/download/v17.15.1/please_17.15.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:f91f1db187331ca111672f9836f62f7b92298f9a7ff6e3b07789e633e299d204
+    # https://github.com/thought-machine/please/releases/download/v17.15.1/please_17.15.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:b18211ccc1c1c55c4fa214900970a0a6fa2844a2ac2ca81c32f2ebe0847f24c3
+    # https://github.com/thought-machine/please/releases/download/v17.15.1/please_17.15.1_linux_amd64.tar.gz
+    linux_amd64: sha256:b326420d7650109b25246124371629e5efdac633aacdc5898805f23addcd7f3e
+    # https://github.com/thought-machine/please/releases/download/v17.15.1/please_17.15.1_linux_arm64.tar.gz
+    linux_arm64: sha256:f82d4430f0ca06c1f9d1d3da4a07c236a7c3f506711e690bc8a49adaa9c7afea
+  '17.16.0':
+    # https://github.com/thought-machine/please/releases/download/v17.16.0/please_17.16.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:e995168a29b6dd9c8b974ce017a8869aafae5b9f716da99f5b0c7af06e68478f
+    # https://github.com/thought-machine/please/releases/download/v17.16.0/please_17.16.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:102fbc21d6cdefb54f3029043d934c0702533b587b92e5910d0a0499bfd6c272
+    # https://github.com/thought-machine/please/releases/download/v17.16.0/please_17.16.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:815bc34bf88ec8d50f436a430b6c504c2b24596da80bc7e931d6a21a61487cc6
+    # https://github.com/thought-machine/please/releases/download/v17.16.0/please_17.16.0_linux_amd64.tar.gz
+    linux_amd64: sha256:9c82f3493c90f9a0ee4fe6c4acd4d63564a2d9603d9dd3d5fbbee296cb4db703
+    # https://github.com/thought-machine/please/releases/download/v17.16.0/please_17.16.0_linux_arm64.tar.gz
+    linux_arm64: sha256:731e0219d42e9f98155aef65dfae252c182e98a969525e393e41b5621a62478a
+  '17.17.0':
+    # https://github.com/thought-machine/please/releases/download/v17.17.0/please_17.17.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:0efbe7086e72df33cd6263e42e2609d1efe45b2258b386b953b943b5f2023b40
+    # https://github.com/thought-machine/please/releases/download/v17.17.0/please_17.17.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:c545506f4d6608c86fab0174d701597c7fdaf933a2818df01ad2f76094bf47c0
+    # https://github.com/thought-machine/please/releases/download/v17.17.0/please_17.17.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:258c42a5984e57c14c78ffde0afa48a2c28cde81e61d9dd56e13e4bb98956e63
+    # https://github.com/thought-machine/please/releases/download/v17.17.0/please_17.17.0_linux_amd64.tar.gz
+    linux_amd64: sha256:14b144c00fdcf965b8d38f08ae9693dc3fe956c5b92c84a7286e0aefaaca4bf0
+    # https://github.com/thought-machine/please/releases/download/v17.17.0/please_17.17.0_linux_arm64.tar.gz
+    linux_arm64: sha256:91c08a7d611d545056187003b543f6fb0b22eec7ba369515055040b0d14454ee
+  '17.18.0':
+    # https://github.com/thought-machine/please/releases/download/v17.18.0/please_17.18.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:0ddebcb0e8687bde8bef8a8f3a41dcf53524c9c6772923fa43105a22fa4acc5f
+    # https://github.com/thought-machine/please/releases/download/v17.18.0/please_17.18.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:d73c810f6f65da667508a9162ee4e5bad33f4a5a79395651b4a53392276602ba
+    # https://github.com/thought-machine/please/releases/download/v17.18.0/please_17.18.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:d83d6e3a0c6f6941cc671d09ed2618429e82813eb8790fd67358efd3b795cb9a
+    # https://github.com/thought-machine/please/releases/download/v17.18.0/please_17.18.0_linux_amd64.tar.gz
+    linux_amd64: sha256:de53ac0b450fe69a00d9891f344e8cb665ccaa56534ff1963aefaddfb37970e5
+    # https://github.com/thought-machine/please/releases/download/v17.18.0/please_17.18.0_linux_arm64.tar.gz
+    linux_arm64: sha256:f5f212e301bb3e67b80c8d78f05623b1714b5eda41455ebece2b68ac81c1768b
+  '17.19.0':
+    # https://github.com/thought-machine/please/releases/download/v17.19.0/please_17.19.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:7e650cba86805d5c89692b7f722886c6be28e56bb3f25aed0e4331d270f1cf4f
+    # https://github.com/thought-machine/please/releases/download/v17.19.0/please_17.19.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:32e3c047df55f8665a95ead62e9658637e8ffa2585bcea165d4adfd04e34c82a
+    # https://github.com/thought-machine/please/releases/download/v17.19.0/please_17.19.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:6126ad660c09ea9f75eda34e29995acc3d18ba136297aa2bae96d5b2bd2b839e
+    # https://github.com/thought-machine/please/releases/download/v17.19.0/please_17.19.0_linux_amd64.tar.gz
+    linux_amd64: sha256:09f8c163f3c6b1e257a9a63c25db475026d60498f1d98c89785781636e5f4c52
+    # https://github.com/thought-machine/please/releases/download/v17.19.0/please_17.19.0_linux_arm64.tar.gz
+    linux_arm64: sha256:57d09bc4f5ad196daee7341354f5543d3e410e7cef5f272f6eaa26a1aa3b859d
+  '17.19.1':
+    # https://github.com/thought-machine/please/releases/download/v17.19.1/please_17.19.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:53b0cfaecfe39ebc300e9e7ee1bb291b850893a7b511036fd9164ed0bfcc3fb2
+    # https://github.com/thought-machine/please/releases/download/v17.19.1/please_17.19.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:b37003fcfabe9556fcc955d969f0e7a00358f8e624be5f6301de030f5d05962a
+    # https://github.com/thought-machine/please/releases/download/v17.19.1/please_17.19.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:343e48c812938a42b3ce4e1ec3a3eee4beadb09c465e852f3c4a02533a6e6164
+    # https://github.com/thought-machine/please/releases/download/v17.19.1/please_17.19.1_linux_amd64.tar.gz
+    linux_amd64: sha256:b26e5c5eec99adde17ed487e114193a2eaab5a47a2fe1a2c2b263f0e34df2022
+    # https://github.com/thought-machine/please/releases/download/v17.19.1/please_17.19.1_linux_arm64.tar.gz
+    linux_arm64: sha256:a0f2074f742eb2037c601720dce12889817d8a32bb95834148587aac742f5d22
+  '17.20.0':
+    # https://github.com/thought-machine/please/releases/download/v17.20.0/please_17.20.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:2c5d64cb8a5ce7ca4f9e1b474bd086f8d615af3badfc3b000cdcf3c7c480bf49
+    # https://github.com/thought-machine/please/releases/download/v17.20.0/please_17.20.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:100cada07bff8bd4d92fad7394c247db9175c6a86238c5408a88da14bd46c5c5
+    # https://github.com/thought-machine/please/releases/download/v17.20.0/please_17.20.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:836b3cd013a817b682982f930c7105a48a415a8182d3f76824d7fe6b22a70e55
+    # https://github.com/thought-machine/please/releases/download/v17.20.0/please_17.20.0_linux_amd64.tar.gz
+    linux_amd64: sha256:7dfdbf13f21d19743dab207f26be9530fb9102404f33d424184562e0af1624e2
+    # https://github.com/thought-machine/please/releases/download/v17.20.0/please_17.20.0_linux_arm64.tar.gz
+    linux_arm64: sha256:3b0c453d0bc35c54a4e8ce74eb38fff1d10cf8ca87c7c06423344040a4d8ce5d
+  '17.21.0':
+    # https://github.com/thought-machine/please/releases/download/v17.21.0/please_17.21.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:5a4bbcfd070bc7030f594081f88530803531da6427259d466fba80d5f0d59584
+    # https://github.com/thought-machine/please/releases/download/v17.21.0/please_17.21.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:a94371b580c6210674dbddf4d7f33d93642991f1a0ea9719961f6860d1c0edde
+    # https://github.com/thought-machine/please/releases/download/v17.21.0/please_17.21.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:f475c83f356132e89b65121f0c3858a4234af1d1921e4cbbca8b7aff9320b608
+    # https://github.com/thought-machine/please/releases/download/v17.21.0/please_17.21.0_linux_amd64.tar.gz
+    linux_amd64: sha256:d9491f4ccc753c4ce103d3718056687d900ec89e7bc85ca68c9231616a9b50f5
+    # https://github.com/thought-machine/please/releases/download/v17.21.0/please_17.21.0_linux_arm64.tar.gz
+    linux_arm64: sha256:750080528a5d29b11fccdd88514a6ae299b59ce6b476e8dfcb3eed1374cf8dc5
+  '17.22.0':
+    # https://github.com/thought-machine/please/releases/download/v17.22.0/please_17.22.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:2403a09c196d41e61cc3e38d5ad110746648ae466abaa09b85bd022591a22826
+    # https://github.com/thought-machine/please/releases/download/v17.22.0/please_17.22.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:be9eb7c2a064b469274db24f490abf91231227bf00305b755d9f1c2dea4d6704
+    # https://github.com/thought-machine/please/releases/download/v17.22.0/please_17.22.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:816f4d44c442525da44c62611627fd351c3ceb2dfecb251136aa72f282f80ec9
+    # https://github.com/thought-machine/please/releases/download/v17.22.0/please_17.22.0_linux_amd64.tar.gz
+    linux_amd64: sha256:ceef9c61886f9a680efead1f41214e7ce857ec798a5a806980f0eac2e8ea4dbb
+    # https://github.com/thought-machine/please/releases/download/v17.22.0/please_17.22.0_linux_arm64.tar.gz
+    linux_arm64: sha256:1c2e27ba92dff255b0206944208527ece357ff7d56887354b0c1e7d8a11adb89
+  '17.23.0':
+    # https://github.com/thought-machine/please/releases/download/v17.23.0/please_17.23.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:da6dfe5a39d960b87fb325dca1b2a9562bfb89efdff1e48932a98bb1c1664e9a
+    # https://github.com/thought-machine/please/releases/download/v17.23.0/please_17.23.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:e701bcaefdaef08e6031cd1bc8794f6450c5640a409c8575cdeb78e3f83d072d
+    # https://github.com/thought-machine/please/releases/download/v17.23.0/please_17.23.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:8057f321462b1e587039726080aabbf63fc65d3f3febd2c597734f90f0ecb720
+    # https://github.com/thought-machine/please/releases/download/v17.23.0/please_17.23.0_linux_amd64.tar.gz
+    linux_amd64: sha256:a770a3baccdbc675661998b568dffb7abf419a44d2a92788eb43a8f383415b3f
+    # https://github.com/thought-machine/please/releases/download/v17.23.0/please_17.23.0_linux_arm64.tar.gz
+    linux_arm64: sha256:4a0b889c36d9b5511fdc7330e828c49ef99d92e6ed524fe3769c52acf606cb9b
+  '17.24.0':
+    # https://github.com/thought-machine/please/releases/download/v17.24.0/please_17.24.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:25d2d2c1746b2e8142027dbc998fcc65d95240da4bc0e7d412cd439e845a7ab4
+    # https://github.com/thought-machine/please/releases/download/v17.24.0/please_17.24.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:3f0928ab7cbd39594dec29c688c95b5c64fcdd976541b0952d0d26d378f6b35c
+    # https://github.com/thought-machine/please/releases/download/v17.24.0/please_17.24.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:f5528b5802b9890f19f74c40d2f7bc12cc907cdfa108a7524169fdfa7c558417
+    # https://github.com/thought-machine/please/releases/download/v17.24.0/please_17.24.0_linux_amd64.tar.gz
+    linux_amd64: sha256:4d7746d1606f77753f2598b1145546d4b3fc248e73a0eebbe6c249397f243797
+    # https://github.com/thought-machine/please/releases/download/v17.24.0/please_17.24.0_linux_arm64.tar.gz
+    linux_arm64: sha256:14c98b5876f8d7b07bec9181fe948b1a1ee57de1d0c211931d6140e314cc171c
+  '17.24.1':
+    # https://github.com/thought-machine/please/releases/download/v17.24.1/please_17.24.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ef66456b69373511b5bf746962e42ddc0b03ddb6e2cf889857cf9d9321197229
+    # https://github.com/thought-machine/please/releases/download/v17.24.1/please_17.24.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:92020f833ecf85ff258bd80ea8b6edd8e82ddc535293e89947e84a94161fc57d
+    # https://github.com/thought-machine/please/releases/download/v17.24.1/please_17.24.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:0b514ff38155ba2f18fb2ba834af537986f680e0e451c25ca3ef98ce9c0b27d4
+    # https://github.com/thought-machine/please/releases/download/v17.24.1/please_17.24.1_linux_amd64.tar.gz
+    linux_amd64: sha256:721e6b9977e8a3f352ab495b5f722a45c9b93a5c2ab8b793561d21ed6b0550d1
+    # https://github.com/thought-machine/please/releases/download/v17.24.1/please_17.24.1_linux_arm64.tar.gz
+    linux_arm64: sha256:0b91d565bbb4cb404643e4506b33dc0a2aee5ea202ce0b28e9045fd078eb184e
+  '17.25.0':
+    # https://github.com/thought-machine/please/releases/download/v17.25.0/please_17.25.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:106b0d6aa563fdf37445ce66f5216f8c88b8d4cf3dfdb5a6d80b73c75134a84e
+    # https://github.com/thought-machine/please/releases/download/v17.25.0/please_17.25.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:6d2bd709211b9e475c2197c6304f66b28ce20bd8ee5c6db079899d2c0eb70764
+    # https://github.com/thought-machine/please/releases/download/v17.25.0/please_17.25.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:3ea7ef1c9f739cb2d0605ae95019c9a61c93caf20a7c66ab496843c070d580ac
+    # https://github.com/thought-machine/please/releases/download/v17.25.0/please_17.25.0_linux_amd64.tar.gz
+    linux_amd64: sha256:3412a6c755b4329b7d09f24c06ca322e61aabe3e1bf106fbc670dda77ac74e4b
+    # https://github.com/thought-machine/please/releases/download/v17.25.0/please_17.25.0_linux_arm64.tar.gz
+    linux_arm64: sha256:7c507fb9cb3b5e7826e240f2b19f4e2fb2ff42c85660263d57c98a1d33332e03
+  '17.25.1':
+    # https://github.com/thought-machine/please/releases/download/v17.25.1/please_17.25.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:c7486930524e7e94f2930bbb04a35ad6bf06a6cc70a18b02dfaf3b8688f10eb3
+    # https://github.com/thought-machine/please/releases/download/v17.25.1/please_17.25.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:e729f23a354acf5771a399a7c7705f5e8f937284266716f701d71adaa86694d6
+    # https://github.com/thought-machine/please/releases/download/v17.25.1/please_17.25.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:9600190db7df1e272970221f251135164b515bf37097557bfca33b8e11c316c9
+    # https://github.com/thought-machine/please/releases/download/v17.25.1/please_17.25.1_linux_amd64.tar.gz
+    linux_amd64: sha256:70cedc4b90110d54d29ca8f56cb74bc3d45a33b960d2cbd1c15d1709790b720f
+    # https://github.com/thought-machine/please/releases/download/v17.25.1/please_17.25.1_linux_arm64.tar.gz
+    linux_arm64: sha256:84e1981d9a87c63011741b40fdec0e3ba6d9fee6370c7c627548f0b9aa869ede
+  '17.26.0':
+    # https://github.com/thought-machine/please/releases/download/v17.26.0/please_17.26.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:8c2ab539f482d718a81f76b2e962cf70e790c23d662c932e99b6e05e88c4dbf7
+    # https://github.com/thought-machine/please/releases/download/v17.26.0/please_17.26.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:e359c41de3011535df047f66ba9d1ff119cd805c43b1e70cdb92b29b2cbd127c
+    # https://github.com/thought-machine/please/releases/download/v17.26.0/please_17.26.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:b8605043b6126b0d78b7db66f6bb79e5cbf213791db39c78b3ca46e87ea13b3f
+    # https://github.com/thought-machine/please/releases/download/v17.26.0/please_17.26.0_linux_amd64.tar.gz
+    linux_amd64: sha256:2be8cbafe551dc3667fd5ed180d55f8ebb747ea9c5370a3ddffdc338e4920f8e
+    # https://github.com/thought-machine/please/releases/download/v17.26.0/please_17.26.0_linux_arm64.tar.gz
+    linux_arm64: sha256:4ac7bea25af984f285b92fb7ff02a3bc0fad0bb4193848e668acfc71f2dd71af
+  '17.27.0':
+    # https://github.com/thought-machine/please/releases/download/v17.27.0/please_17.27.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:4c66692cbc147c4b07b65b6e102c9fd38ba2450574afbea4b5aec3dbcdd9abf4
+    # https://github.com/thought-machine/please/releases/download/v17.27.0/please_17.27.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:b4c2c2908fbd0602cb9b6a3280a6f1e32f2e98dd9666c1b1775d829e284bb12e
+    # https://github.com/thought-machine/please/releases/download/v17.27.0/please_17.27.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:70c8500e5b346a054c0126763bfde0fbb5b9c6f020d58252beadfa3a4c7d7bac
+    # https://github.com/thought-machine/please/releases/download/v17.27.0/please_17.27.0_linux_amd64.tar.gz
+    linux_amd64: sha256:d5d5cf788a6b72e50e8cb5db329a66a735a4c587c806edf664afa47bfdeffb09
+    # https://github.com/thought-machine/please/releases/download/v17.27.0/please_17.27.0_linux_arm64.tar.gz
+    linux_arm64: sha256:c18cf6e8a8f17a867dceda22350bdc722dfbe54cc5eeeb7151fee1392be8401f
+  '17.28.0':
+    # https://github.com/thought-machine/please/releases/download/v17.28.0/please_17.28.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:81e72430b86aa84bd3294f96f3daa6d425bad75d7125716b1825c30e41d4d03c
+    # https://github.com/thought-machine/please/releases/download/v17.28.0/please_17.28.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:9a2494c201bbb06f9a1365e32e6a95f9dd1fca4c03b13a66d9616dab1576658f
+    # https://github.com/thought-machine/please/releases/download/v17.28.0/please_17.28.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:afd46533572583d7b63a2d1e478b17f28eeaafe21d0d56f17e0f0231c6c62e4f
+    # https://github.com/thought-machine/please/releases/download/v17.28.0/please_17.28.0_linux_amd64.tar.gz
+    linux_amd64: sha256:e4ed8c4957b52ab6e0ac8fe1904b14b6d388a35dbfcd34903611707d0e5af308
+    # https://github.com/thought-machine/please/releases/download/v17.28.0/please_17.28.0_linux_arm64.tar.gz
+    linux_arm64: sha256:d2482033089496d1c3e5c4484d368cdcb76d371ef4fb5b98c5cc3a57fb4cddca
+  '17.29.0':
+    # https://github.com/thought-machine/please/releases/download/v17.29.0/please_17.29.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:9e0b941dd0527330be2539871da6711fc255b593ce6e56db364bb2fcb2bf3717
+    # https://github.com/thought-machine/please/releases/download/v17.29.0/please_17.29.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:c2e92f6e5bbafb0dba7b16defa9c460141c3dc274cc5e26f28307a577b41e4b6
+    # https://github.com/thought-machine/please/releases/download/v17.29.0/please_17.29.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:5b3b5483a1ca7fe636b22963f1fcb25a24b8324cef4e7702c876b11d1b14846e
+    # https://github.com/thought-machine/please/releases/download/v17.29.0/please_17.29.0_linux_amd64.tar.gz
+    linux_amd64: sha256:6fbcbc4a3afa3d3d9330afe82c86d564c5277ebc95036a2556995cfa3932f478
+    # https://github.com/thought-machine/please/releases/download/v17.29.0/please_17.29.0_linux_arm64.tar.gz
+    linux_arm64: sha256:fc9672b5bb6b3f86561c76c8385aed8e9b370bf917836d9f092f4e281aa70c1e
+  '17.29.1':
+    # https://github.com/thought-machine/please/releases/download/v17.29.1/please_17.29.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:9116136f582f5a0b0ac41f9438eb641c93ed1c325e8930cf345407c70a67d933
+    # https://github.com/thought-machine/please/releases/download/v17.29.1/please_17.29.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:917696309406d2b75c35348062f0a2235c41f0b4509424be0f86a3df841aec22
+    # https://github.com/thought-machine/please/releases/download/v17.29.1/please_17.29.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:c64aac9d313af674d33a5103a2cdfccf79cb9814b93b5ad60a3bfbd27fb6349b
+    # https://github.com/thought-machine/please/releases/download/v17.29.1/please_17.29.1_linux_amd64.tar.gz
+    linux_amd64: sha256:ac249a3593ad5357782a559bb803340d68c1a5596644b7ee97b937f653046746
+    # https://github.com/thought-machine/please/releases/download/v17.29.1/please_17.29.1_linux_arm64.tar.gz
+    linux_arm64: sha256:fc7a5b76617dd4cffef25e5aafdfedadfb2498f5cde5b81ca5edb2222997c120
+  '17.30.0':
+    # https://github.com/thought-machine/please/releases/download/v17.30.0/please_17.30.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:7d335ff087ddcc78c91253ba24f975be797a798b9f56e52e806a5d725912fb55
+    # https://github.com/thought-machine/please/releases/download/v17.30.0/please_17.30.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:1bb15c347e5ec7f05cafa51695f7f80580cf857b1661fd8f480c63a350b5670a
+    # https://github.com/thought-machine/please/releases/download/v17.30.0/please_17.30.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:2719374dd5005148ed4820f9d78912d40e4ed90cd5fdd86dc36070c4743e1824
+    # https://github.com/thought-machine/please/releases/download/v17.30.0/please_17.30.0_linux_amd64.tar.gz
+    linux_amd64: sha256:c7e1a5f2c7253755a5a9bde80e257a398d8f722ef6ebbbe4a68421c659af1510
+    # https://github.com/thought-machine/please/releases/download/v17.30.0/please_17.30.0_linux_arm64.tar.gz
+    linux_arm64: sha256:e4c1951c2d3d0da55bf50b5d4686980eedb2478e5a5086fea74c91f7c89ffeef
+  '17.30.1':
+    # https://github.com/thought-machine/please/releases/download/v17.30.1/please_17.30.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:6e8d0d2c17d4f0d711f3adeb324b366b949dbcd3c930948f6dc97fec97558dc7
+    # https://github.com/thought-machine/please/releases/download/v17.30.1/please_17.30.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:941ebb2521ab40f3c96301629107c40d461c0ba0a2512fe63c0a0be1fd661b23
+    # https://github.com/thought-machine/please/releases/download/v17.30.1/please_17.30.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:8ce2fb135b2e807d7bb70a7776c7966cc86d638396be851458b62a68f4e7ab7f
+    # https://github.com/thought-machine/please/releases/download/v17.30.1/please_17.30.1_linux_amd64.tar.gz
+    linux_amd64: sha256:cf64c3ae46b95bac1662b811a5f0cb6e84bf638634808832d91e04b0660868df
+    # https://github.com/thought-machine/please/releases/download/v17.30.1/please_17.30.1_linux_arm64.tar.gz
+    linux_arm64: sha256:6c2944639fb480e6eee626674523cccd05e736f1bf404fe6869488fa374cb361
+  '17.31.0':
+    # https://github.com/thought-machine/please/releases/download/v17.31.0/please_17.31.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:b9d7984baab73a5576eabdbac9289daceaaee207f5a1e2c52cd59e5de28e68c1
+    # https://github.com/thought-machine/please/releases/download/v17.31.0/please_17.31.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:cb472b35ce41c9075b8103b1fb4ff423b9c65f2395c51ee134bd6d2dd04edb6c
+    # https://github.com/thought-machine/please/releases/download/v17.31.0/please_17.31.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:31a1ad27c6feb89f2a1f5487fd3cf8177da6ce38103d3420a34b08a8e9da5d0a
+    # https://github.com/thought-machine/please/releases/download/v17.31.0/please_17.31.0_linux_amd64.tar.gz
+    linux_amd64: sha256:9b2aed24187c3ec7cb990652b12d0b72fbb3b70d04c6fadb00962d08995ad45e
+    # https://github.com/thought-machine/please/releases/download/v17.31.0/please_17.31.0_linux_arm64.tar.gz
+    linux_arm64: sha256:9bb81ea3f74a35637b57fd8984417e9db4f5ef96f325c296a23020482ed14ec1
+  '17.31.1':
+    # https://github.com/thought-machine/please/releases/download/v17.31.1/please_17.31.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:1cb09ecca335bff220503d429db72739aebc1795098cb02699f08a75a33c26df
+    # https://github.com/thought-machine/please/releases/download/v17.31.1/please_17.31.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:1f31ec33e9d2f5d5f1b191bb81c04b39bed9e79712a6ce0b9a167d8585f22e39
+    # https://github.com/thought-machine/please/releases/download/v17.31.1/please_17.31.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:5c641cdd7df691d7356cb37fb27995dd318de52a4a63162e0235eecab1e12050
+    # https://github.com/thought-machine/please/releases/download/v17.31.1/please_17.31.1_linux_amd64.tar.gz
+    linux_amd64: sha256:e0826fb6498def1b26fa17e9439d763fa1992704deccea6943a4682eb5dc0036
+    # https://github.com/thought-machine/please/releases/download/v17.31.1/please_17.31.1_linux_arm64.tar.gz
+    linux_arm64: sha256:06a30cb98b0438849d8be93e67b3ed42204aeb3c0e62246005a4a833ccf38389
+  '17.31.2':
+    # https://github.com/thought-machine/please/releases/download/v17.31.2/please_17.31.2_darwin_amd64.tar.gz
+    darwin_amd64: sha256:4e85efa5ff82890ddb05753bd706c8cd575658119bbd7c97810e9fdd68363f4e
+    # https://github.com/thought-machine/please/releases/download/v17.31.2/please_17.31.2_darwin_arm64.tar.gz
+    darwin_arm64: sha256:2936f913e35af8721ed61db534b9aeb5f5b4181eb8806b7fe7f65497e90f8d11
+    # https://github.com/thought-machine/please/releases/download/v17.31.2/please_17.31.2_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:72a6da5db81dad2b1e743cb83edb616c8ec209de40e7663b69b3a733dffc2364
+    # https://github.com/thought-machine/please/releases/download/v17.31.2/please_17.31.2_linux_amd64.tar.gz
+    linux_amd64: sha256:91d44b0247040462a873a689c30323fd40df12bae369b5b9dd832b73e7ffced8
+    # https://github.com/thought-machine/please/releases/download/v17.31.2/please_17.31.2_linux_arm64.tar.gz
+    linux_arm64: sha256:8786f1eff9ab46ba6d7770b4a50124b61b534ec69615e6d99b345a681683efc6
+  '17.32.0':
+    # https://github.com/thought-machine/please/releases/download/v17.32.0/please_17.32.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:82bd0022f283ba23fecdcaa32df1196da28d5eae0ecc81f30fbe992a169c15ff
+    # https://github.com/thought-machine/please/releases/download/v17.32.0/please_17.32.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:70ab8c90ba3b86aac6184fee0ee123b89eb439e09721ace76e10fdf34975f213
+    # https://github.com/thought-machine/please/releases/download/v17.32.0/please_17.32.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:7326d4580123556a93fa25a44694753ea3aefa21c40881fdf18c57b45ae63265
+    # https://github.com/thought-machine/please/releases/download/v17.32.0/please_17.32.0_linux_amd64.tar.gz
+    linux_amd64: sha256:bc2187af7b9cc043ca60855c0dfc4ca8840bf3bd55d55f4add2cba16da97ed82
+    # https://github.com/thought-machine/please/releases/download/v17.32.0/please_17.32.0_linux_arm64.tar.gz
+    linux_arm64: sha256:f5ff1e45b7dbc97f1f5d28a265e5caf77d8c77abd692f9561b33aa1c218a58ad
+  '17.33.0':
+    # https://github.com/thought-machine/please/releases/download/v17.33.0/please_17.33.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:b43d28eb28dcd62cb9bf2388654601e45ef6d590df73f18acce46d909e11c585
+    # https://github.com/thought-machine/please/releases/download/v17.33.0/please_17.33.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:864f422600272e110218eb5ca146c1381bb98c77213253f0dea71972848b168c
+    # https://github.com/thought-machine/please/releases/download/v17.33.0/please_17.33.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:faa443f3357bfcf5aae44deae5ac1177c29090ea09126fed84c3e3a9ef708212
+    # https://github.com/thought-machine/please/releases/download/v17.33.0/please_17.33.0_linux_amd64.tar.gz
+    linux_amd64: sha256:124248ba5c9eee6f689a5b91a940b87b87db3b920b11f466b2375164d2c7cee2
+    # https://github.com/thought-machine/please/releases/download/v17.33.0/please_17.33.0_linux_arm64.tar.gz
+    linux_arm64: sha256:bd3f8d3e178f273c3339fffc2c103e24b36eda888fe6615fa471dc787347418e
+  '17.34.0':
+    # https://github.com/thought-machine/please/releases/download/v17.34.0/please_17.34.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:44b7fcb4a54d9b9e4cc93b74019d207632303fe588790b7f2cbb40169532e648
+    # https://github.com/thought-machine/please/releases/download/v17.34.0/please_17.34.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:47386f0124f09806808c2912b93fade841778412c860a05d72ea242fb22d02c6
+    # https://github.com/thought-machine/please/releases/download/v17.34.0/please_17.34.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:375e6a411d4ec4cf1920297fbc43ff73af5c139761331c288293915638a1db2b
+    # https://github.com/thought-machine/please/releases/download/v17.34.0/please_17.34.0_linux_amd64.tar.gz
+    linux_amd64: sha256:a3741bb3206dbccd3a9a2f3ee2d827295fdacd4ba1ca4d1b4df9a1e707b8e63f
+    # https://github.com/thought-machine/please/releases/download/v17.34.0/please_17.34.0_linux_arm64.tar.gz
+    linux_arm64: sha256:797bfc6613f0cd4e0bb9df8af763a11a29a4eb47312964137ba2d70972c8b9b9
+  '17.35.0':
+    # https://github.com/thought-machine/please/releases/download/v17.35.0/please_17.35.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ec76e5f8f295ff30afb8f70a36a73b6766e7265d39615a48b482d68f48e14dd9
+    # https://github.com/thought-machine/please/releases/download/v17.35.0/please_17.35.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:fd9da712f6f5f44b84268f03bd3011c5c9465365b58d025d595de17966a6a3c2
+    # https://github.com/thought-machine/please/releases/download/v17.35.0/please_17.35.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:491a2be9995a70cb196f4cef09cd3f793c3b5b66e73c553d06b02716258624e1
+    # https://github.com/thought-machine/please/releases/download/v17.35.0/please_17.35.0_linux_amd64.tar.gz
+    linux_amd64: sha256:72cd28dc2411d46e2226794ee7f4de469ecc762d66b98d563830642876e78a80
+    # https://github.com/thought-machine/please/releases/download/v17.35.0/please_17.35.0_linux_arm64.tar.gz
+    linux_arm64: sha256:405d368104af23d15949ac6bfc6ed72ab2c6d304e7e6253a568ba649de3af543
+  '17.35.1':
+    # https://github.com/thought-machine/please/releases/download/v17.35.1/please_17.35.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:7285b6d46193d4d0302d05f770e3436200c4607a3a9a1d58d62dd521a8670a1b
+    # https://github.com/thought-machine/please/releases/download/v17.35.1/please_17.35.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:277b1cb2b8d68e21730497f00f75a1d03fe9d7a3a8326e1065751c0338d7920d
+    # https://github.com/thought-machine/please/releases/download/v17.35.1/please_17.35.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:7a907bb4bd10e5a4b64d39ed0b3dcb6439854b0f316d89a642d5e94964508803
+    # https://github.com/thought-machine/please/releases/download/v17.35.1/please_17.35.1_linux_amd64.tar.gz
+    linux_amd64: sha256:0201286f7a462c2d624c7d55cea37411c000f33b3a5d087b44b56cfb9bdab22e
+    # https://github.com/thought-machine/please/releases/download/v17.35.1/please_17.35.1_linux_arm64.tar.gz
+    linux_arm64: sha256:eb37f50fbba967789b0d1c0335a0042ea6cf249007e7a9ea48767ee37fc3da91
+  '17.35.2':
+    # https://github.com/thought-machine/please/releases/download/v17.35.2/please_17.35.2_darwin_amd64.tar.gz
+    darwin_amd64: sha256:1333971045a0e2361bd91f4adff95cbb968144ea9b6775593d0b0db8eb4de137
+    # https://github.com/thought-machine/please/releases/download/v17.35.2/please_17.35.2_darwin_arm64.tar.gz
+    darwin_arm64: sha256:e89a8dc94893ada7828c27c0255937f9e740b23ff45eb1ff9be4d284955fbfe4
+    # https://github.com/thought-machine/please/releases/download/v17.35.2/please_17.35.2_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:6fa527c3bff13f2b05690bb432dc5aa4e40eb47b99f8819984c5035ffdd1a4ee
+    # https://github.com/thought-machine/please/releases/download/v17.35.2/please_17.35.2_linux_amd64.tar.gz
+    linux_amd64: sha256:7867613b9f3c505e1e647e1e33c3436bb560157160e6a1511720a7756da65cfb
+    # https://github.com/thought-machine/please/releases/download/v17.35.2/please_17.35.2_linux_arm64.tar.gz
+    linux_arm64: sha256:768d4efd97b85ca8a145c9875c6b72d867d79fc70af58ec85d31eb97c2c14ce7
+  '17.36.0':
+    # https://github.com/thought-machine/please/releases/download/v17.36.0/please_17.36.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:17ae8b0f34446befc327b043e00f1561c8718c25319c79a2f5ba5a3a0d16132b
+    # https://github.com/thought-machine/please/releases/download/v17.36.0/please_17.36.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:fa92e2f765d72acc3c3d776984c500dae313e0b268aa5e175c40b6c592a05bc1
+    # https://github.com/thought-machine/please/releases/download/v17.36.0/please_17.36.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:aff35370271f28e3f0c98b2da880528c6b0adb01357c1e7bc38a6396080a22c1
+    # https://github.com/thought-machine/please/releases/download/v17.36.0/please_17.36.0_linux_amd64.tar.gz
+    linux_amd64: sha256:50856c57c55f8cf6ef8123ac5e0a0097d2feb936b013d6a2c450ffc1008c758a
+    # https://github.com/thought-machine/please/releases/download/v17.36.0/please_17.36.0_linux_arm64.tar.gz
+    linux_arm64: sha256:391c03218c905fcfb47144a3316e6d7f56d49e2051ec8b943c59fda11c78e30b
+  '17.36.1':
+    # https://github.com/thought-machine/please/releases/download/v17.36.1/please_17.36.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:841491244c31446c2a576c6c41a31a9806e9d4a28ff1cc1cd91f447699226d1e
+    # https://github.com/thought-machine/please/releases/download/v17.36.1/please_17.36.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:3c5146e747f7ea8a7fc8b4c6f5746caf84f04d51599f946f1a094079735b6506
+    # https://github.com/thought-machine/please/releases/download/v17.36.1/please_17.36.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:5302d1218b15656c22392718ddc1cfd70052874d370de2ce2a56b7b90af59b6f
+    # https://github.com/thought-machine/please/releases/download/v17.36.1/please_17.36.1_linux_amd64.tar.gz
+    linux_amd64: sha256:fbfb696e375d129506efcdcd92bda19c6ea11c3e5a62d4a2eb9ee7a9916545d0
+    # https://github.com/thought-machine/please/releases/download/v17.36.1/please_17.36.1_linux_arm64.tar.gz
+    linux_arm64: sha256:b88e5f56d91a40a59471597f8f4770e7325104159e0723223a4cbb29482b400f
+  '17.37.0':
+    # https://github.com/thought-machine/please/releases/download/v17.37.0/please_17.37.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:0d4e170fc47cb665b7038502c63a8fc35c031553a182700d19189f65704effc9
+    # https://github.com/thought-machine/please/releases/download/v17.37.0/please_17.37.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:42781a784e15b910e55148588f6551bda1cae273912da6b61696e9992b730aa2
+    # https://github.com/thought-machine/please/releases/download/v17.37.0/please_17.37.0_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:6990b2bde712b4a378c58f13801f7aa4374343f140cebe8563c0d6d077de6cbd
+    # https://github.com/thought-machine/please/releases/download/v17.37.0/please_17.37.0_linux_amd64.tar.gz
+    linux_amd64: sha256:d96481cfee1d7dd25dd53f556c9fe3f486b94dd1c2a4f90abdca0ed4685ce0c1
+    # https://github.com/thought-machine/please/releases/download/v17.37.0/please_17.37.0_linux_arm64.tar.gz
+    linux_arm64: sha256:e04bcf10aa7a54b9e7c5baae02d9ba94a1a04e86e9dc0a0ae3301db71b477239
+  '17.37.1':
+    # https://github.com/thought-machine/please/releases/download/v17.37.1/please_17.37.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:5274446b4952d94cccbc528803d575c73e7f150a62a9d016c37bebb49b8954ae
+    # https://github.com/thought-machine/please/releases/download/v17.37.1/please_17.37.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:cb0b993b6d82af6b8e0cde8a138dd64fcd11ac90ba693c28f244e2035b7928b0
+    # https://github.com/thought-machine/please/releases/download/v17.37.1/please_17.37.1_freebsd_amd64.tar.gz
+    freebsd_amd64: sha256:b86a5beb3889ea98c9c2845c038dad3d061555ba3ccd2cd6e325ca1bc3576c48
+    # https://github.com/thought-machine/please/releases/download/v17.37.1/please_17.37.1_linux_amd64.tar.gz
+    linux_amd64: sha256:965c15c4ac74c9c3721cb11d5699fe63ea28b3fe31772d9debe69c9ebf18dfef
+    # https://github.com/thought-machine/please/releases/download/v17.37.1/please_17.37.1_linux_arm64.tar.gz
+    linux_arm64: sha256:587169f44d07b7773dc5c13aa8bda81df278a964289ff0b686214124299911e8
